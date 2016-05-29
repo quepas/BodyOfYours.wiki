@@ -1,6 +1,6 @@
 ### License
 
-License file can be put into application's main directory with filename as "License.dat"
+License file can be put into application's main directory with name "License.dat"
 
 ### Scanning
 
